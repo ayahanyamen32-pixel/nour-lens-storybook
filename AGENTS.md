@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Single-page site: sections live in src/components/site and are reached by hash anchors from src/routes/index.tsx, because the brief asks for one scrolling portfolio.
+- Booking validation lives in src/lib/booking.ts (zod) with tests in src/test/booking.test.ts, so rules stay testable apart from the UI.
+- Small gold text uses the --gold-deep token, not --accent, because the brand gold fails contrast at small sizes on off-white.
+- Frontend prototype only: the booking form never sends or stores data until a backend is explicitly requested.
